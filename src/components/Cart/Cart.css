@@ -1,0 +1,9 @@
+.cart-container {
+    display: inline;
+    margin-left: 10px;
+}
+
+.cart-container img {
+    width: 100px;
+    border-radius: 10px;
+}

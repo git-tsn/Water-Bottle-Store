@@ -1,0 +1,21 @@
+
+.card {
+    width: fit-content;
+    background-color: #464545;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    box-shadow: 100px;
+    padding: 20px;
+    transition: border-color 0.3s;
+    transition: padding 0.3s;
+}
+
+.card img {
+    width: 60%;
+    border-radius: 50%;
+}
+
+.card:hover {
+    padding: 30px;
+    border-color: #76ff64;
+}
